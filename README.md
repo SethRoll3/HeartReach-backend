@@ -13,6 +13,8 @@
   <img src="https://img.shields.io/badge/Socket.IO-4.7-E85D42?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO" />
   <img src="https://img.shields.io/badge/JWT-HS256-C9472C?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
   <img src="https://img.shields.io/badge/Tests-4%2F4%20passing-2E8B57?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Tests" />
+  <br /><br />
+  <a href="https://github.com/SethRoll3/HeartReach-backend"><img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repositorio en GitHub" /></a>
 </div>
 
 <h3 align="center">API REST + tiempo real para conectar voluntarios con causas que importan.</h3>
@@ -495,8 +497,8 @@ const room = [senderId, receiverId].sort().join('_')
 ### 1 · Clonar e instalar
 
 ```bash
-git clone -b dev git@github.com:Gauvago-LosGauchitos/Heart-Reach-backend.git
-cd Heart-Reach-backend
+git clone https://github.com/SethRoll3/HeartReach-backend.git
+cd HeartReach-backend
 npm install
 ```
 
