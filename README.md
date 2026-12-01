@@ -493,6 +493,7 @@ const room = [senderId, receiverId].sort().join('_')
 | npm | 10+ |
 | MongoDB | Local en `27017` o Atlas |
 | Git | Cualquier versión reciente |
+| Frontend | [HeartReach-frontend](https://github.com/SethRoll3/HeartReach-frontend) (opcional, para la interfaz) |
 
 ### 1 · Clonar e instalar
 
