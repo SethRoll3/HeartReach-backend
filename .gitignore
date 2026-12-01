@@ -1,0 +1,9 @@
+/node_modules
+/.vscode
+.env
+.env.local
+*.log
+
+# Archivos subidos por usuarios: la carpeta se versiona vacía por privacidad
+/dataImages/*
+!/dataImages/.gitkeep
